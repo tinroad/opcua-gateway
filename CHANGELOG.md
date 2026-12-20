@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.1.0](https://github.com/tinroad/opcua-gateway/compare/v1.0.1...v1.1.0) (2026-12-20)
 
 
+### Bug Fixes
+
+* **logger:** honor `LOG_FILE_ERROR` and `LOG_FILE_COMBINED` environment variables with safe relative-path resolution and automatic parent directory creation
+
 ### Dependencies & Runtime
 
 * **deps:** update `node-opcua` minimum floor to `^2.196.0` and refresh production dependency floors (`express`, `helmet`, `winston`, `net-snmp`, `dotenv`, `cors`, `morgan`, `express-validator`, `serve-index`)
@@ -23,7 +27,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Documentation
 
-* **readme:** sharpen opening value proposition and add `Production & Commercial Support` section
+* **readme:** sharpen opening value proposition and add `Production & Commercial Support` section (`README.md` and `README.es.md`)
 
 ## [1.0.1](https://github.com/tinroad/opcua-gateway/compare/v1.0.0...v1.0.1) (2026-08-19)
 
