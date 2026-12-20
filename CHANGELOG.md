@@ -5,6 +5,26 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0](https://github.com/tinroad/opcua-gateway/compare/v1.0.1...v1.1.0) (2026-12-20)
+
+
+### Dependencies & Runtime
+
+* **deps:** update `node-opcua` minimum floor to `^2.196.0` and refresh production dependency floors (`express`, `helmet`, `winston`, `net-snmp`, `dotenv`, `cors`, `morgan`, `express-validator`, `serve-index`)
+* **deps:** add `chalk` (`^6.0.1`) to work around an undeclared runtime import in `node-opcua-certificate-manager@2.195.0` during `--omit=dev` production installs
+* **deps:** upgrade `supertest` to `^7.3.2` and override `nodemon`'s `minimatch` to `^11.0.19` to resolve `GHSA-g3hv-75wg-m249` and `GHSA-c859-jr93-m5j4`
+* **runtime:** align `engines.node` requirement to `>=22.13.0` matching `node-opcua@2.196.0`, CI, and `node:22-alpine`
+
+### Docker & Infrastructure
+
+* **docker:** run `node src/server.js` directly as container `CMD` for clean `SIGTERM` handling and clear npm cache after production install
+* **docker:** remove obsolete top-level `version` key and align `LOG_FILE_*` paths with `/usr/src/app/logs` in `docker-compose.yml`
+* **docker:** exclude `.env*`, `package-lock.json`, `logs`, `coverage`, and `.github` in `.dockerignore`
+
+### Documentation
+
+* **readme:** sharpen opening value proposition and add `Production & Commercial Support` section
+
 ## [1.0.1](https://github.com/tinroad/opcua-gateway/compare/v1.0.0...v1.0.1) (2026-08-19)
 
 

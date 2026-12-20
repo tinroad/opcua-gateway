@@ -1,7 +1,14 @@
 node_modules
+package-lock.json
 npm-debug.log
 Dockerfile
 .dockerignore
 .git
 .gitignore
+.github
+.env
+.env.*
+!.env.example
+logs
+coverage
 *.log

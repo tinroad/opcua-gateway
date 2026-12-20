@@ -8,7 +8,7 @@ WORKDIR /usr/src/app
 # Instalar dependencias
 COPY package*.json ./
 COPY .husky/install.mjs ./.husky/install.mjs
-RUN npm install --omit=dev
+RUN npm install --omit=dev --no-audit --no-fund && npm cache clean --force
 
 # Copiar código fuente
 COPY . .
@@ -20,4 +20,4 @@ RUN mkdir -p /usr/src/app/logs
 EXPOSE 3000
 
 # Comando para ejecutar la aplicación
-CMD ["npm", "start"]
+CMD ["node", "src/server.js"]

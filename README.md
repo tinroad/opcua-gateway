@@ -6,7 +6,9 @@
   <img src="assets/logo.png" alt="Logo Gateway OPC UA - Puente IT/OT" width="200"> 
 </p>
 
-**Do you need to access data from your OPC UA servers from web applications or IT systems easily and securely? This Gateway acts as a robust bridge, offering a modern REST API and advanced monitoring over OPC UA.**
+**A lightweight, Docker-ready open-source OPC UA REST gateway—compatible with Kepware IoT Gateway (`/api/iotgateway`) endpoints and equipped with built-in SNMP (v1/v2c/v3) & Zabbix monitoring.**
+
+Bridge industrial OPC UA servers to web applications, scripts, and IT platforms securely over HTTP/REST without dealing directly with OPC UA protocol complexity.
 
 ## [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -83,6 +85,7 @@ graph TD
 - [Requirements](#requirements)
 - [Code of Conduct](#code-of-conduct)
 - [Contributing](#contributing)
+- [Production & Commercial Support](#production--commercial-support)
 - [License](#license)
 - [Author](#author)
 
@@ -219,7 +222,7 @@ npm run dev
 ### Native Production Deployment
 
 ```bash
-# 1. Make sure you have Node.js >= 20.0.0 on your server
+# 1. Make sure you have Node.js >= 22.13.0 on your server
 
 # 2. Clone or copy the source code to your server
 
@@ -566,7 +569,7 @@ project/
 
 ## Requirements
 
-- Node.js >= 20.0.0
+- Node.js >= 22.13.0
 - Accessible OPC UA server on the network.
 - (Optional) Valid OPC UA certificates if using Sign or SignAndEncrypt security modes.
 - (Recommended) Docker and Docker Compose for easy deployment.
@@ -597,6 +600,14 @@ This project uses [Conventional Commits](https://www.conventionalcommits.org/) f
 Where `<type>` can be `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`, `revert`, `config`.
 
 For more details on how to contribute, please see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
+
+## Production & Commercial Support
+
+The core OPC UA Gateway is and remains **100% open source under the MIT License**.
+
+If your team is running it in production or migrating from **Kepware IoT Gateway** and needs commercial support, migration assistance, or enterprise capabilities—such as a Web UI / tag browser, multi-server OPC UA support, OAuth2/JWT authentication, certificate management, or high availability—you can reach out directly via [diego@exacross.com](mailto:diego@exacross.com?subject=OPC%20UA%20Gateway%20-%20Production%20%2F%20Commercial%20Inquiry).
 
 ---
 

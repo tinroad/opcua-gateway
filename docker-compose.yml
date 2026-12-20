@@ -1,5 +1,3 @@
-version: '3'
-
 services:
   opc-gateway:
     build: .
@@ -17,8 +15,8 @@ services:
       - AUTH_USERNAME=${AUTH_USERNAME:-admin}
       - AUTH_PASSWORD=${AUTH_PASSWORD:-}
       - LOG_LEVEL=info
-      - LOG_FILE_ERROR=/logs/error.log
-      - LOG_FILE_COMBINED=/logs/combined.log
+      - LOG_FILE_ERROR=/usr/src/app/logs/error.log
+      - LOG_FILE_COMBINED=/usr/src/app/logs/combined.log
       - LOG_TO_CONSOLE=true
     volumes:
       - ./logs:/usr/src/app/logs
