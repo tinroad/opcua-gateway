@@ -20,7 +20,7 @@ Thank you for your interest in contributing to the OPC Gateway project! We welco
 
 4. **Make Your Changes**: Implement your feature or fix the bug. Be sure to write clear, concise commit messages. This helps maintain a clean project history. For example:
    ```bash
-   git commit -m "Fix issue with user authentication"
+   git commit -m "fix: correct user authentication"
    ```
 
 5. **Run Tests**: Ensure that all tests pass before submitting your changes. You can run the tests using:
@@ -31,7 +31,7 @@ Thank you for your interest in contributing to the OPC Gateway project! We welco
 
 6. **Commit Your Changes**: Once you are satisfied with your changes, commit them:
    ```bash
-   git commit -m "Add my feature"
+   git commit -m "feat: add my feature"
    ```
    Make sure to include a detailed description of what your changes do and why they are necessary.
 
@@ -64,6 +64,12 @@ Please adhere to the [Code of Conduct](CODE_OF_CONDUCT.md) in all interactions r
 ## Documentation
 
 - Use JSDoc to document functions and classes. Ensure that each function has a clear description of its purpose and parameters.
+
+## Releases and versioning
+
+Release Please owns version numbers and release changelog entries. Do not manually bump package metadata or add a versioned release entry in a normal PR. Use Conventional Commits (`fix:`, `feat:`, and `BREAKING CHANGE:` where appropriate); the automation calculates the next semantic version from the published tag. A maintainer reviews and approves the generated release PR. Verify the proposed version and CI, then verify the versioned Docker image and `latest` after release.
+
+See [AGENTS.md](AGENTS.md) for the complete release policy, including exceptional overrides.
 
 ## Code Review Process
 
