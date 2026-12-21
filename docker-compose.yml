@@ -6,7 +6,7 @@ services:
       - '3000:3000'
     environment:
       - NODE_ENV=production
-      - OPC_ENDPOINT=opc.tcp://127.0.0.1:4840
+      - OPC_ENDPOINT=${OPC_ENDPOINT:-opc.tcp://127.0.0.1:4840}
       - OPC_SECURITY_MODE=1
       - OPC_SECURITY_POLICY=None
       - OPC_NAMESPACE=2
