@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1](https://github.com/tinroad/opcua-gateway/compare/v1.1.0...v1.1.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **compose:** honor configured OPC UA endpoint ([#8](https://github.com/tinroad/opcua-gateway/issues/8)) ([43ed170](https://github.com/tinroad/opcua-gateway/commit/43ed17006dac43a1bf7e7a06efb480e0323b0523))
+
 ## [1.1.0](https://github.com/tinroad/opcua-gateway/compare/v1.0.1...v1.1.0) (2026-12-21)
 
 
